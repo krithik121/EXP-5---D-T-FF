@@ -15,9 +15,11 @@ Q(next) = T ⊕ Q   (Q(next) = Q if T = 0, Q(next) = Q' if T = 1)
 <img width="625" height="50" alt="image" src="https://github.com/user-attachments/assets/65034a51-5642-46ac-940a-f7ee975cea9c" />
 
 ## Design / RTL Program
+<img width="1917" height="1077" alt="Screenshot 2026-12-04 173446" src="https://github.com/user-attachments/assets/07da3486-f68d-44bc-9a18-1c97db2a69c3" />
 
 ## Testbench Program
 
+<img width="1913" height="1060" alt="Screenshot 2026-12-04 173519" src="https://github.com/user-attachments/assets/6baa8549-895c-4926-9bfe-789d8aeef8c6" />
 
 
 ## Truth Table
@@ -78,7 +80,9 @@ Q(next) = T ⊕ Q   (T Flip-Flop)
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 **## Output**
+<img width="1652" height="697" alt="Screenshot 2026-12-04 173831" src="https://github.com/user-attachments/assets/944d4e67-825a-4f9c-9fc2-dd9d2c59f1f4" />
 
+<img width="1648" height="705" alt="Screenshot 2026-12-04 174521" src="https://github.com/user-attachments/assets/4e9bb20a-a067-44c4-bea5-697d9416a3bb" />
 
 ## Viva-Voce Questions
 
